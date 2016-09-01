@@ -1,4 +1,3 @@
-### HOMEWORK PROJECT
 Main goals:
 - Create secure Web application using any programming language you are already known e.g. PHP, JAVA, ASP ect.
 - Web application should have functionallity against top 10 most common web security vulnerabilities. (https://www.toptal.com/security/10-most-common-web-security-vulnerabilities). 
