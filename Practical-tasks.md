@@ -1,4 +1,3 @@
-### PRACTICAL TASKS
 ___
 ### 1 TASK (10 points)
 ___
